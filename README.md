@@ -1,8 +1,6 @@
 <div align="center">
 
-# Gubli Abdullai Sitobu
-
-### Software Engineer · AI-native · Accra / Kumasi, Ghana
+<img src="./assets/banner.svg" alt="Gubli Abdullai Sitobu, Software Engineer" width="100%" />
 
 I build products people keep using, from the Figma file to the database.
 
@@ -10,7 +8,7 @@ I build products people keep using, from the Figma file to the database.
 
 </div>
 
----
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## About me
 
@@ -77,7 +75,7 @@ More case studies at [gubli.is-a.dev](https://gubli.is-a.dev).
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
 
----
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 <div align="center">
 
